@@ -127,6 +127,4 @@ email="zidansatriaalfarizi@gmail.com"
 denzidans@semarang:~$ echo "Got a project in mind? Let's build it."
 ```
 
-<sub>README & portfolio ini diadaptasi dari <a href="https://github.com/LT-SYAII/LT-SYAII">LT-SYAII/LT-SYAII</a>.</sub>
-
 </div>
