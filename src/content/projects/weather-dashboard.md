@@ -1,11 +1,11 @@
 ---
-title: "Weather Dashboard"
-description: "Real-time weather information with forecasts and historical data."
-pubDate: "2024-05-10"
-tech: ["JavaScript", "API Integration", "Chart.js"]
-projectUrl: "#"
-githubUrl: "#"
-image: "/placeholder-project.jpg"
+title: "DansTune"
+description: "Aplikasi musik web dan Android (DansTuneXO) dengan mode Audio Only."
+pubDate: "2026-12-19"
+tech: ["JavaScript", "Capacitor", "Android"]
+projectUrl: "https://den-zidan.sang.ceo"
+githubUrl: "https://github.com/zidan-dev636"
+image: "/profile.jpg"
 ---
 
-An intuitive weather dashboard providing real-time weather information, forecasts, and historical data visualization. The application integrates with multiple weather APIs to provide accurate and comprehensive weather data. Interactive charts and graphs help users visualize trends and make informed decisions based on weather patterns.
+DansTune adalah aplikasi musik web dengan mode Audio Only dari sumber legal, dan DansTuneXO adalah versi Android-nya dengan library lokal dan unduhan.

@@ -11,9 +11,9 @@ export interface Props {
 }
 
 const { 
-	title = "Bang_syaii - Full Stack Developer",
-	description = "Full Stack Developer based in Indonesia. Building robust, high-performance web applications and scalable systems with clean code.",
-	image = "/profile.jpg",
+	title = "Den Zidans - Web, Mobile App & Bot Developer",
+	description = "Den Zidans, web, mobile app, and bot developer based in Semarang, Indonesia. Building invitation platforms, AI chat, music apps, and WhatsApp bots.",
+	image = "https://avatars.githubusercontent.com/u/211090414?v=4",
   lang = 'en'
 } = Astro.props;
 
@@ -32,12 +32,11 @@ const canonicalURL = new URL(Astro.url.pathname, Astro.site);
 		<title>{title}</title>
 		<meta name="title" content={title} />
 		<meta name="description" content={description} />
-		<meta name="author" content="Bang_syaii" />
-		<meta name="keywords" content="Full Stack Developer, Web Developer, Software Engineer, System Architect, Indonesia, Astro, React, Node.js, Backend Developer, Frontend Engineer, Portfolio, Clean Code" />
+		<meta name="author" content="Den Zidans" />
+		<meta name="keywords" content="Den Zidans, Web Developer, Mobile App Developer, Bot Developer, WhatsApp Bot, Semarang, Indonesia, Astro, React, Next.js, Node.js, Python, Portfolio" />
 		
 		<meta name="robots" content="index, follow" />
 		<meta name="googlebot" content="index, follow" />
-		<meta name="google-site-verification" content="MTwFZ8wIkDszF5f2Q-EsFVTFtXfu7VxDhBW2QUBYP9k" />
 
 		<meta name="theme-color" content="#050505" />
 		<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
@@ -45,15 +44,15 @@ const canonicalURL = new URL(Astro.url.pathname, Astro.site);
 
 		<meta name="mobile-web-app-capable" content="yes" />
 		<meta name="apple-mobile-web-app-capable" content="yes" />
-		<meta name="application-name" content="Bang_syaii" />
-		<meta name="apple-mobile-web-app-title" content="Bang_syaii" />
+		<meta name="application-name" content="Den Zidans" />
+		<meta name="apple-mobile-web-app-title" content="Den Zidans" />
 
 		<meta property="og:type" content="website" />
 		<meta property="og:url" content={canonicalURL} />
 		<meta property="og:title" content={title} />
 		<meta property="og:description" content={description} />
 		<meta property="og:image" content={new URL(image, Astro.url)} />
-		<meta property="og:site_name" content="Bang_syaii Portfolio" />
+		<meta property="og:site_name" content="Den Zidans Portfolio" />
 		<meta property="og:locale" content={lang === 'id' ? 'id_ID' : 'en_US'} />
 
 		<meta property="twitter:card" content="summary_large_image" />
@@ -61,10 +60,9 @@ const canonicalURL = new URL(Astro.url.pathname, Astro.site);
 		<meta property="twitter:title" content={title} />
 		<meta property="twitter:description" content={description} />
 		<meta property="twitter:image" content={new URL(image, Astro.url)} />
-		<meta property="twitter:creator" content="@bang_syaii" />
 
 		<meta name="geo.region" content="ID" />
-		<meta name="geo.placename" content="Indonesia" />
+		<meta name="geo.placename" content="Semarang, Indonesia" />
 
 		<link rel="preconnect" href="https://fonts.googleapis.com">
 		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>

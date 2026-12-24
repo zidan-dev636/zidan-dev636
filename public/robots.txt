@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://bang.syaii.sbs/sitemap-index.xml
+Sitemap: https://den-zidan.sang.ceo/sitemap-index.xml

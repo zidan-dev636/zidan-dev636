@@ -13,27 +13,19 @@ export interface Props {
 const { lang } = Astro.props;
 const t = useTranslations(lang);
 
-const birthDate = new Date('2008-01-18');
-const today = new Date();
-let age = today.getFullYear() - birthDate.getFullYear();
-const monthDiff = today.getMonth() - birthDate.getMonth();
-if (monthDiff < 0 || (monthDiff === 0 && today.getDate() < birthDate.getDate())) {
-  age--;
-}
-
 const allProjects = getProjects();
 const featuredProjects = allProjects.slice(0, 3);
 
 // Updated Tech Stack: JavaScript Ecosystem Focus
-const techNames1 = ['REACT', 'NEXT.JS', 'ASTRO', 'VUE.JS', 'SVELTE', 'SOLID', 'TAILWIND', 'TYPESCRIPT'];
-const techNames2 = ['NODE.JS', 'EXPRESS', 'NESTJS', 'BUN', 'VITE', 'PRISMA', 'MONGODB', 'POSTGRESQL'];
+const techNames1 = ['REACT', 'NEXT.JS', 'ASTRO', 'TAILWIND', 'TYPESCRIPT', 'JAVASCRIPT', 'PYTHON', 'CAPACITOR'];
+const techNames2 = ['NODE.JS', 'EXPRESS', 'BAILEYS', 'PM2', 'CLOUDFLARE', 'VERCEL', 'MONGODB', 'SQLITE'];
 
 const marqueeText1 = [...techNames1, ...techNames1, ...techNames1, ...techNames1];
 const marqueeText2 = [...techNames2, ...techNames2, ...techNames2, ...techNames2];
 ---
 
 <Layout
-  title="Bang_syaii - Full Stack Developer | Indonesia"
+  title="Den Zidans - Web, Mobile App & Bot Developer | Semarang"
   description={t('hero.desc')}
   lang={lang}
 >
@@ -79,17 +71,17 @@ const marqueeText2 = [...techNames2, ...techNames2, ...techNames2, ...techNames2
               <div class="w-48 h-48 xl:w-64 xl:h-64 bg-black mb-8 flex items-center justify-center border-[3px] border-white shadow-[8px_8px_0_0_white]">
                 <Terminal class="w-24 h-24 xl:w-32 xl:h-32 text-[#69de10]" />
               </div>
-              <h2 class="text-3xl xl:text-4xl font-black mb-2 text-white uppercase">Bang_syaii</h2>
-              <p class="text-[#69de10] font-mono text-sm border-[2px] border-[#69de10] px-2 py-1 mb-6">FULL STACK DEV</p>
+              <h2 class="text-3xl xl:text-4xl font-black mb-2 text-white uppercase">Den_Zidans</h2>
+              <p class="text-[#69de10] font-mono text-sm border-[2px] border-[#69de10] px-2 py-1 mb-6">WEB • MOBILE • BOT DEV</p>
               
               <div class="grid grid-cols-2 gap-4 w-full text-sm font-mono border-t-[3px] border-white pt-6">
                 <div class="text-left">
                   <p class="text-gray-400 text-xs mb-1">LOC</p>
-                  <p class="font-bold text-white">INDONESIA</p>
+                  <p class="font-bold text-white">SEMARANG, ID</p>
                 </div>
                 <div class="text-right">
-                  <p class="text-gray-400 text-xs mb-1">EXP</p>
-                  <p class="font-bold text-white">3+ YEARS</p>
+                  <p class="text-gray-400 text-xs mb-1">AGE</p>
+                  <p class="font-bold text-white">20 YO</p>
                 </div>
               </div>
             </div>
@@ -109,8 +101,8 @@ const marqueeText2 = [...techNames2, ...techNames2, ...techNames2, ...techNames2
             <div class="relative z-10 shadow-[8px_8px_0_0_white]">
               <div class="w-full aspect-square bg-black border-[3px] border-white overflow-hidden">
                 <img 
-                  src="/profile.jpg" 
-                  alt="Bang syaii" 
+                  src="https://avatars.githubusercontent.com/u/211090414?v=4" 
+                  alt="Den Zidans" 
                   class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 scale-110 hover:scale-100" 
                 />
               </div>
@@ -136,7 +128,7 @@ const marqueeText2 = [...techNames2, ...techNames2, ...techNames2, ...techNames2
 
           <div class="mt-16 flex gap-8 xl:gap-12">
             <div class="bg-[#1a1a1a] border-[3px] border-white p-6 min-w-[140px] xl:min-w-[180px]">
-              <span class="block text-4xl xl:text-6xl font-black text-[#69de10]">3+</span>
+              <span class="block text-4xl xl:text-6xl font-black text-[#69de10]">28</span>
               <span class="text-sm font-mono text-white uppercase tracking-widest">{t('stats.exp')}</span>
             </div>
             <div class="bg-[#1a1a1a] border-[3px] border-white p-6 min-w-[140px] xl:min-w-[180px]">
@@ -152,25 +144,25 @@ const marqueeText2 = [...techNames2, ...techNames2, ...techNames2, ...techNames2
             <h3 class="text-2xl font-black mb-4 flex items-center gap-3 text-white">
               <Code2 class="w-6 h-6 text-[#69de10]" /> {t('skills.languages')}
             </h3>
-            <p class="text-gray-400 font-mono text-sm">JavaScript, TypeScript, Python, Java, PHP</p>
+            <p class="text-gray-400 font-mono text-sm">JavaScript, TypeScript, Python, C++, PHP</p>
           </div>
           <div class="modern-brutalist-card p-8 bg-black reveal-element reveal-delay-100">
             <h3 class="text-2xl font-black mb-4 flex items-center gap-3 text-white">
               <Wrench class="w-6 h-6 text-[#69de10]" /> {t('skills.frameworks')}
             </h3>
-            <p class="text-gray-400 font-mono text-sm">React, Next.js, Astro, Express, Tailwind</p>
+            <p class="text-gray-400 font-mono text-sm">React, Next.js, Astro, Express, Capacitor, Tailwind</p>
           </div>
           <div class="modern-brutalist-card p-8 bg-black reveal-element reveal-delay-200">
             <h3 class="text-2xl font-black mb-4 flex items-center gap-3 text-white">
               <Cpu class="w-6 h-6 text-[#69de10]" /> {t('skills.tools')}
             </h3>
-            <p class="text-gray-400 font-mono text-sm">Git, Node.js, Docker, MongoDB, SQLite</p>
+            <p class="text-gray-400 font-mono text-sm">Git, Node.js, PM2, Cloudflare, Vercel, MongoDB, SQLite</p>
           </div>
           <div class="modern-brutalist-card p-8 bg-black reveal-element reveal-delay-300">
             <h3 class="text-2xl font-black mb-4 flex items-center gap-3 text-white">
               <Globe class="w-6 h-6 text-[#69de10]" /> {t('skills.interests')}
             </h3>
-            <p class="text-gray-400 font-mono text-sm">Open Source, Machine Learning, UI/UX Design</p>
+            <p class="text-gray-400 font-mono text-sm">WhatsApp Bot, AI Lokal, Undangan Digital, UI/UX Design</p>
           </div>
       </div>
     </div>

@@ -1,11 +1,11 @@
 ---
-title: "Task Management App"
-description: "A productivity application for managing personal and team tasks."
-pubDate: "2024-03-22"
-tech: ["Astro", "TypeScript", "Tailwind CSS"]
-projectUrl: "#"
-githubUrl: "#"
-image: "/placeholder-project.jpg"
+title: "Florence Chat"
+description: "AI chat dengan model lokal Florence (Ollama) yang jalan di server sendiri via Cloudflare Tunnel."
+pubDate: "2026-12-23"
+tech: ["Python", "Ollama", "Cloudflare Tunnel"]
+projectUrl: "https://ai.den-zidan.com"
+githubUrl: "https://github.com/zidan-dev636"
+image: "/profile.jpg"
 ---
 
-A sleek and efficient task management application designed to boost productivity. Features include task creation, categorization, due dates, priority levels, and team collaboration tools. The app uses Astro for fast loading times and TypeScript for type safety, ensuring a reliable and maintainable codebase.
+Florence Chat adalah aplikasi AI chat yang berjalan di laptop sendiri dengan model lokal Florence berbasis Ollama, online lewat Cloudflare Tunnel, lengkap dengan landing page, registrasi, dan panel admin.

@@ -1,11 +1,11 @@
 ---
-title: "E-Commerce Platform"
-description: "A full-featured online store with payment processing and inventory management."
-pubDate: "2024-01-15"
-tech: ["React", "Node.js", "MongoDB"]
-projectUrl: "#"
-githubUrl: "#"
-image: "/placeholder-project.jpg"
+title: "Undangin"
+description: "Platform undangan digital & cetak dengan template premium, RSVP, QR check-in, dan pembayaran QRIS."
+pubDate: "2026-12-21"
+tech: ["Next.js", "TypeScript", "Tailwind CSS"]
+projectUrl: "https://undangin-ten.vercel.app"
+githubUrl: "https://github.com/zidan-dev636"
+image: "/profile.jpg"
 ---
 
-This is a comprehensive e-commerce solution built with modern web technologies. The platform features a responsive user interface, secure payment processing, and a robust inventory management system. It includes features like user authentication, product search and filtering, shopping cart functionality, and order tracking.
+Undangin adalah platform undangan digital dan cetak: dashboard, template gratis dan premium, editor bagian, kelola tamu, RSVP, ucapan, amplop digital, QR check-in, denah meja, dan layar acara, dengan pembayaran premium via QRIS.

@@ -50,7 +50,7 @@ This project is not a static site. It runs as a dynamic Node.js server to suppor
 
 ### 2. Clone Repository
 ```bash
-git clone https://github.com/LT-SYAII/LT-SYAII.git my-portfolio
+git clone https://github.com/zidan-dev636/zidan-dev636.git my-portfolio
 cd my-portfolio
 ```
 
@@ -166,4 +166,4 @@ Edit `src/layouts/Layout.astro`. The default props handle the global meta tags. 
 
 ---
 
-**Developed by Bang_syaii**
+**Developed by Den Zidans** (adapted from LT-SYAII/LT-SYAII)

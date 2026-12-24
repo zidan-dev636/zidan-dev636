@@ -6,7 +6,7 @@ import node from '@astrojs/node';
 
 // https://astro.build/config
 export default defineConfig({
-  site: 'https://bang.syaii.sbs', // Replace with your actual domain
+  site: 'https://den-zidan.sang.ceo',
   output: 'server',
   adapter: node({
     mode: 'standalone',

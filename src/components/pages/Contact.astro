@@ -1,7 +1,7 @@
 ---
 import Layout from '../../layouts/Layout.astro';
 import Marquee from '../Marquee.astro';
-import { Mail, Send, Github, Facebook } from 'lucide-astro';
+import { Mail, Instagram, Github, Music2 } from 'lucide-astro';
 import { useTranslations } from '../../i18n/utils';
 
 export interface Props {
@@ -13,10 +13,10 @@ const t = useTranslations(lang);
 ---
 
 <Layout
-  title={lang === 'id' ? 'Kontak - Bang_syaii' : 'Contact - Bang_syaii'}
+  title={lang === 'id' ? 'Kontak - Den Zidans' : 'Contact - Den Zidans'}
   description={lang === 'id' 
-    ? 'Hubungi Bang_syaii untuk kolaborasi rekayasa perangkat lunak, pengembangan full stack, atau konsultasi teknis.'
-    : 'Get in touch with Bang_syaii for software engineering collaborations, full stack development, or technical consultations.'}
+    ? 'Hubungi Den Zidans untuk kolaborasi pengembangan web, aplikasi mobile, bot WhatsApp, atau konsultasi teknis.'
+    : 'Get in touch with Den Zidans for web development, mobile app, WhatsApp bot collaborations, or technical consultations.'}
   lang={lang}
 >
   <section class="section relative">
@@ -77,7 +77,7 @@ const t = useTranslations(lang);
 
         <div class="lg:col-span-5 reveal-element reveal-delay-300 flex flex-col gap-6">
           
-          <a href="mailto:saipulrohman3431@gmail.com" class="group relative bg-[#111] p-8 border-[3px] border-[#69de10] shadow-[8px_8px_0_0_#fff] hover:shadow-[12px_12px_0_0_#69de10] hover:translate-x-[-4px] hover:translate-y-[-4px] transition-all duration-300 overflow-hidden">
+          <a href="mailto:zidansatriaalfarizi@gmail.com" class="group relative bg-[#111] p-8 border-[3px] border-[#69de10] shadow-[8px_8px_0_0_#fff] hover:shadow-[12px_12px_0_0_#69de10] hover:translate-x-[-4px] hover:translate-y-[-4px] transition-all duration-300 overflow-hidden">
             <div class="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition-opacity">
               <Mail class="w-32 h-32 text-white" />
             </div>
@@ -85,7 +85,7 @@ const t = useTranslations(lang);
             <div class="relative z-10">
               <h3 class="text-2xl font-black text-white mb-2 uppercase tracking-tighter group-hover:text-[#69de10] transition-colors">Email Me</h3>
               <p class="text-xl md:text-3xl font-bold text-[#69de10] break-all group-hover:text-white transition-colors">
-                saipulrohman3431<br/>@gmail.com
+                zidansatriaalfarizi<br/>@gmail.com
               </p>
               
               <div class="mt-8 flex items-center gap-3">
@@ -98,29 +98,29 @@ const t = useTranslations(lang);
           </a>
 
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
-            <!-- Telegram Card -->
-            <a href="https://t.me/bang_syaii" target="_blank" class="group bg-[#111] p-6 border-[3px] border-white hover:border-[#69de10] transition-colors duration-300 relative overflow-hidden">
+            <!-- Instagram Card -->
+            <a href="https://www.instagram.com/den.zidans" target="_blank" class="group bg-[#111] p-6 border-[3px] border-white hover:border-[#69de10] transition-colors duration-300 relative overflow-hidden">
               <div class="absolute -bottom-4 -right-4 text-white/5 group-hover:text-[#69de10]/10 transition-colors">
-                <Send class="w-24 h-24" />
+                <Instagram class="w-24 h-24" />
               </div>
-              <h3 class="text-xl font-bold text-white mb-4 relative z-10">Telegram</h3>
-              <p class="text-sm font-mono text-[#69de10] font-bold relative z-10 group-hover:text-white transition-colors">@bang_syaii</p>
+              <h3 class="text-xl font-bold text-white mb-4 relative z-10">Instagram</h3>
+              <p class="text-sm font-mono text-[#69de10] font-bold relative z-10 group-hover:text-white transition-colors">@den.zidans</p>
             </a>
 
-            <a href="https://github.com/LT-SYAII" target="_blank" class="group bg-[#111] p-6 border-[3px] border-white hover:border-[#69de10] transition-colors duration-300 relative overflow-hidden">
+            <a href="https://github.com/zidan-dev636" target="_blank" class="group bg-[#111] p-6 border-[3px] border-white hover:border-[#69de10] transition-colors duration-300 relative overflow-hidden">
               <div class="absolute -bottom-4 -right-4 text-white/5 group-hover:text-[#69de10]/10 transition-colors">
                 <Github class="w-24 h-24" />
               </div>
               <h3 class="text-xl font-bold text-white mb-4 relative z-10">GitHub</h3>
-              <p class="text-sm font-mono text-[#69de10] font-bold relative z-10 group-hover:text-white transition-colors">@LT-SYAII</p>
+              <p class="text-sm font-mono text-[#69de10] font-bold relative z-10 group-hover:text-white transition-colors">@zidan-dev636</p>
             </a>
 
-            <a href="https://facebook.com/bang.syaii.sbs" target="_blank" class="group bg-[#111] p-6 border-[3px] border-white hover:border-[#69de10] transition-colors duration-300 relative overflow-hidden">
+            <a href="https://www.tiktok.com/@jidandadann" target="_blank" class="group bg-[#111] p-6 border-[3px] border-white hover:border-[#69de10] transition-colors duration-300 relative overflow-hidden">
               <div class="absolute -bottom-4 -right-4 text-white/5 group-hover:text-[#69de10]/10 transition-colors">
-                <Facebook class="w-24 h-24" />
+                <Music2 class="w-24 h-24" />
               </div>
-              <h3 class="text-xl font-bold text-white mb-4 relative z-10">Facebook</h3>
-              <p class="text-sm font-mono text-[#69de10] font-bold relative z-10 group-hover:text-white transition-colors">@bang.syaii.sbs</p>
+              <h3 class="text-xl font-bold text-white mb-4 relative z-10">TikTok</h3>
+              <p class="text-sm font-mono text-[#69de10] font-bold relative z-10 group-hover:text-white transition-colors">@jidandadann</p>
             </a>
           </div>
 
